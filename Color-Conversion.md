@@ -44,7 +44,7 @@ An object corresponding to color model can be created using one of the classes:
 
 A device independent colour space is one where the coordinates used to specify the colour will produce the same colour wherever they are applied. In context of this package, they can be equated to models XYZ, xyY, Lab, LCh(ab), LCh(uv) and L\*a\*b.
 
-### **Constructor**
+#### **Constructor**
 In most cases the constructor will require 3 arguments: values, illuminant type and observer angle.
 
 * **Values**
