@@ -25,7 +25,7 @@ Conversion can be done between pairs of different color models and transcription
 
 <br>
 
-## **Objects - intro**
+## **Objects**
 
 An object corresponding to color model can be created using one of the classes:
 * `tei187\ColorTools\Measures\HSL`,
