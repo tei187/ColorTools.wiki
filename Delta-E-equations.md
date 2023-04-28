@@ -1,5 +1,3 @@
-# Delta E equations
-
 ## CIE76
 
 $$\LARGE \Delta E_{76} = \sqrt{\left ( \Delta L \right )^{2} + \left ( \Delta a \right )^{2} + \left ( \Delta b \right )^{2}}$$
