@@ -40,7 +40,7 @@ An object corresponding to color model can be created using one of the classes:
 
 <br>
 
-## **Device-independent models**
+### **Device-independent models**
 
 A device independent colour space is one where the coordinates used to specify the colour will produce the same colour wherever they are applied. In context of this package, they can be equated to models XYZ, xyY, Lab, LCh(ab), LCh(uv) and L\*a\*b.
 
@@ -74,7 +74,7 @@ var_dump($swatch_XYZ->getValues());
 */
 ```
 
-### **Assigning**
+#### **Assigning**
 ```php
 use tei187\ColorTools\Measures\Lab;
 
@@ -86,11 +86,11 @@ $swatch_Lab->setValues(63.16, -3.67, -3.29) // set values
 
 <br>
 
-## **Device-dependent models - RGB**
+### **Device-dependent models - RGB**
 
 A device dependent colour space is one where the resultant colour depends on the equipment and the set-up used to produce it. In context of this package, they can be equated to models RGB, HSL, HSV.
 
-### **Constructor**
+#### **Constructor**
 
 Due to the fact that there exist different color models used to describe RGB measures, the constructor for RGB requires different input arguments: values and primaries. 
 * **Values** are not atypical to normal constructor. For ease of use, they can be assigned in three different ways:
@@ -105,7 +105,7 @@ use tei187\ColorTools\Measures\RGB;
 $swatch = new RGB('#ff8800', 'sRGB');
 ```
 
-### **Conversion**
+#### **Conversion**
 
 Converting to RGB **will change the object's illuminant** to the one typical for specified primaries. If you wish to translate it using a different illuminant white point, chromatic adaptation has to be applied on the conversion outcome. This is quite important while converting to device-independent models.
 
@@ -121,7 +121,7 @@ echo $swatch_RGB->getIlluminantName();
 // because 'sRGB' primaries use 'D65' as standard illuminant.
 ```
 
-### **Returning values**
+#### **Returning values**
 
 Also, RGB-based objects can return values in various formatting.
 ```php
@@ -138,7 +138,7 @@ print_r( $swatch->getValuesString() );   // (string) "rgb(255,136,0)"
 
 <br>
 
-## **Device-dependent models - HSL & HSV**
+### **Device-dependent models - HSL & HSV**
 
 Because HSL and HSV models are a representation of RGB model, while converting to device-independent models, it is required to specify the set of RGB primaries to which the HSL and HSV models refer to. If not, sRGB is used as default.
 
