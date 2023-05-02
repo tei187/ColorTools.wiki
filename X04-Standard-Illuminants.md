@@ -8,7 +8,7 @@ By using a standard illuminant in combination with a color measuring device, it 
 
 <br>
 
-## **List**
+## **Standard List**
 
 List of standard illuminants with available chromaticity coordinates of white point for different standard observer:
 

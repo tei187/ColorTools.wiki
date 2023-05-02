@@ -8,11 +8,13 @@ Overall, color contrast is an important consideration in design to ensure that i
 
 <br>
 
-## Application
+---
+
+<br>
+
+Color contrast calculation is based on each models' method called `getContrast()`. It is required to pass only one argument, being an object of specific color model. The second argument is rounding precision (integer value or null). The third is a boolean flag, if the outcome should be returned as a ratio to 1.
 
 ```php
-use tei187\ColorTools\Measures\HSL;
-
 use tei187\ColorTools\Measures\HSL;
 
 $swatch1 = new HSL;
@@ -21,6 +23,15 @@ $swatch1->setValues(46, 1, .5);
 $swatch2 = new HSL;
 $swatch2->setValues(46, .3, .2);
 
-var_dump($swatch1->getContrast($swatch2));
-// float(7.4096678210433)
+# direct calculation
+  $swatch1->getContrast($swatch2);
+  // float(7.4096678210433)
+
+# calculation with rounding
+  $swatch1->getContrast($swatch2, 2);
+  // float(7.41)
+
+# calculation with rounding and formatting to string with a:b syntax
+  $swatch1->getContrast($swatch2, 2, true);
+  // string(6) "7.41:1"
 ```
