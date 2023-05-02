@@ -59,35 +59,50 @@ $$\forall i \in (1,2)$$
 
 $$C^{\ast }_{i,ab} = \sqrt{{a^{\ast}_i}^2 + {b^{\ast}_i}^2}$$
 
-$$\bar{C}^{\ast}_{ab} = \frac{C^{\ast }_{1,ab} + C^{\ast }_{2,ab}}{2}$$
+```math
+\bar{C}^{\ast}_{ab} = \frac{C^{\ast }_{1,ab} + C^{\ast }_{2,ab}}{2}
+```
+```math
+G = .5 \times \left ( 1 - \sqrt{\frac{{C^{\ast }_{ab}}^{7}}{{C^{\ast }_{ab}}^{7} + 25^7}} \right )
+```
+```math
+{a}'_{i} = (1 + G) \times a^{\ast }_{i}
+```
+```math
+{C}'_{i} = \sqrt{{{a}'_{i}}^2 + {{b}'_{i}}^2}
+```
 
-$$G = .5 \times \left ( 1 - \sqrt{\frac{{C^{\ast }_{ab}}^{7}}{{C^{\ast }_{ab}}^{7} + 25^7}} \right )$$
-
-$${a}'_{i} = (1 + G) \times a^{\ast }_{i}$$
-
-$${C}'_{i} = \sqrt{{{a}'_{i}}^2 + {{b}'_{i}}^2}$$
-
-$${h}'_{i} = \begin{cases}
+```math
+{h}'_{i} = \begin{cases}
 0 & \text{ if } b^{\ast}_{i} = {a}'_{i} = 0 \\ 
 \tan^{-1}(b^{\ast}_{i}, {a}'_{i}) & \text{ otherwise }
-\end{cases}$$
+\end{cases}
+```
 
 $$\Delta {L}' = L^{\ast}_2 - L^{\ast}_1$$
 
 $$\Delta {C}' = {C}'_2 - {C}'_1$$
 
-$$\Delta {h}' = \begin{cases}
+```math
+\Delta {h}' = \begin{cases}
 0 & \text{ if } {C}'_{1}{C}'_{2} = 0 \\ 
 {h}'_{2} - {h}'_{1} & \text{ if } {C}'_{1}{C}'_{2}\neq0; \left | {h}'_{2} - {h}'_{1} \right | \leq  180^{\circ} \\ 
 \left ( {h}'_{2} - {h}'_{1} \right ) - 360 & \text{ if } {C}'_{1}{C}'_{2}\neq0; \left ( {h}'_{2} - {h}'_{1} \right ) > 180^{\circ} \\ 
 \left ( {h}'_{2} - {h}'_{1} \right ) + 360 & \text{ if } {C}'_{1}{C}'_{2}\neq0; \left ( {h}'_{2} - {h}'_{1} \right )< -180^{\circ}
-\end{cases}$$
+\end{cases}
+```
 
-$$\Delta {H}' = 2 \times \sqrt{{C}'_{1}{C}'_{2}} \times \sin{\left ( \frac{\Delta {h}'}{2} \right )}$$
+```math
+\Delta {H}' = 2 \times \sqrt{{C}'_{1}{C}'_{2}} \times \sin{\left ( \frac{\Delta {h}'}{2} \right )}
+```
 
-$${\bar{L}}' = \frac{\left( L^{\ast }_{1} + L^{\ast }_{2} \right )}{2}$$
+```math
+{\bar{L}}' = \frac{\left( L^{\ast }_{1} + L^{\ast }_{2} \right )}{2}
+```
 
-$${\bar{C}}' = \frac{\left( {C}'_{1} + {C}'_{2} \right )}{2}$$
+```math
+{\bar{C}}' = \frac{\left( {C}'_{1} + {C}'_{2} \right )}{2}
+```
 
 $${\bar{h}}' = \begin{cases}
 \frac{{h}'_1 + {h}'_2}{2} & \text{ if } \left | {h}'_1 - {h}'_2 \right | \leq 180^{\circ}; {C}'_1 {C}'_2 \neq 0 \\ 
