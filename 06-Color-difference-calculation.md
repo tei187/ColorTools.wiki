@@ -19,7 +19,7 @@ This package contains algorithms for four popular methods:
 - CIEDE2000, using `deltaCIE00()` method,
 - CMC l:c, using `deltaCMClc()` method.
 
-Altnernatively, you can use indirect method `delta()`, using qualified delta E name (as seen in [Delta E](X05-Delta-E.md#standard-list)), as presented below.
+Altnernatively, you can use indirect method `delta()`, using qualified delta E name (as seen in [Delta E](https://github.com/tei187/ColorTools/wiki/X05-Delta-E#standard-list)), as presented below.
 
 ```php
 use tei187\ColorTools\Measures\XYZ;

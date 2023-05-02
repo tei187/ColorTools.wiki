@@ -2,7 +2,7 @@
 
 There are different methods of setting the illuminant for our object:
 
-* use qualified standard illuminants names (as seen in [Standard Illuminants](X04-Standard-Illuminants.md#standard-list) chapter),
+* use qualified standard illuminants names (as seen in [Standard Illuminants](https://github.com/tei187/ColorTools/wiki/X04-Standard-Illuminants#standard-list) chapter),
     ```php
     use tei187\ColorTools\Measures\Lab;
 
@@ -28,7 +28,7 @@ Before we jump into it, it is worth noting that RGB primaries are only relevant 
 
 RGB primaries can be set through:
 
-* appropriate, qualified primaries name (as seen in [RGB Primaries](X03-RGB-Primaries.md#standard-list) chapter),
+* appropriate, qualified primaries name (as seen in [RGB Primaries](https://github.com/tei187/ColorTools/wiki/X03-RGB-Primaries#standard-list) chapter),
     ```php
     use tei187\ColorTools\Measures\RGB;
 
