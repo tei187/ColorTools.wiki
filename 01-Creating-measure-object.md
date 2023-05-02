@@ -1,4 +1,4 @@
-First you should define an object corresponding to the values you want to use.
+First you should define an object corresponding to the values you want to use. All the available objects fall under the `tei187\ColorTools\Measures\` namespace.
 
 For the sake of conversion algorithms, all available models are divided into two groups: device dependent and independent models. Device independent models include xyY, XYZ, Lab, Luv, LCh(ab), LCh(uv). Device dependent models include RGB, HSL, HSV *(technically, HSL & HSV can be both kinds, however due to easier abstraction in this package they are assumed to be device dependent)*. In constructors for classes of both types, the first argument is always the appropriate values to the model, while the second argument will be the illuminant (by default D50) for device independent models and RGB primaries (by default sRGB) for device dependent models.
 
