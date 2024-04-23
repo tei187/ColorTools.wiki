@@ -4,7 +4,7 @@ There are different methods of setting the illuminant for our object:
 
 * use qualified standard illuminants names (as seen in [Standard Illuminants](https://github.com/tei187/ColorTools/wiki/X04-Standard-Illuminants#standard-list) chapter),
     ```php
-    use tei187\ColorTools\Measures\Lab;
+    use tei187\ColorTools\ColorModels\Lab;
 
     $lab = new Lab();
     $lab->setValues([ 63.12, -3.12, 3.31 ])
@@ -14,7 +14,7 @@ There are different methods of setting the illuminant for our object:
 
 * passing xy chromaticity values of the white point
     ```php
-    use tei187\ColorTools\Measures\Lab;
+    use tei187\ColorTools\ColorModels\Lab;
 
     $lab = new Lab();
     $lab->setValues([ 63.12, -3.12, 3.31 ])
@@ -30,7 +30,7 @@ RGB primaries can be set through:
 
 * appropriate, qualified primaries name (as seen in [RGB Primaries](https://github.com/tei187/ColorTools/wiki/X03-RGB-Primaries#standard-list) chapter),
     ```php
-    use tei187\ColorTools\Measures\RGB;
+    use tei187\ColorTools\ColorModels\RGB;
 
     $RGB = new RGB();
     $RGB->setValues("#c7fe00")
@@ -38,7 +38,7 @@ RGB primaries can be set through:
     ```
 * a custom set of primaries.
     ```php
-    use tei187\ColorTools\Measures\RGB;
+    use tei187\ColorTools\ColorModels\RGB;
     use tei187\ColorTools\Conversion\RGBPrimaries\Custom as CustomPrimaries;
 
     # creating new primaries with:

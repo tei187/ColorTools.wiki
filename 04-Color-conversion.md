@@ -17,7 +17,7 @@ Overall, color conversions are an important tool for working with images and vid
 Conversions for each model are handled through methods with syntax equivalent to `to{Color_model_name}()`. As such:
 
 ```php
-use tei187\ColorTools\Measures\XYZ;
+use tei187\ColorTools\ColorModels\XYZ;
 
 $measure = new XYZ([.2967, .3178, .2817]);
 
@@ -37,7 +37,7 @@ $measure->toHSV();    // returns HSV object
 While translating from device independent to device dependent model, it is important to remember that defining the set of RGB primaries is required. By default, sRGB primaries are used. If you wish to use another, you have to specify it as an argument in method.
 
 ```php
-use tei187\ColorTools\Measures\XYZ;
+use tei187\ColorTools\ColorModels\XYZ;
 
 $measure = new XYZ([.2967, .3178, .2817]);
 

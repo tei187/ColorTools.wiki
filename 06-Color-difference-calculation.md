@@ -22,8 +22,8 @@ This package contains algorithms for four popular methods:
 Altnernatively, you can use indirect method `delta()`, using qualified delta E name (as seen in [Delta E](https://github.com/tei187/ColorTools/wiki/X05-Delta-E#standard-list)), as presented below.
 
 ```php
-use tei187\ColorTools\Measures\XYZ;
-use tei187\ColorTools\Measures\LCh;
+use tei187\ColorTools\ColorModels\XYZ;
+use tei187\ColorTools\ColorModels\LCh;
 
 $a = new XYZ([.2967, .3178, .2817]);
 $b = new LCh([63.61469287626, 9.1862923416512, 103.13494521567]);

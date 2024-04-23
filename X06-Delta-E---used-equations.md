@@ -1,4 +1,4 @@
-## CIE76
+## CIE76 equation
 
 $$\LARGE \Delta E_{76} = \sqrt{\left ( \Delta L \right )^{2} + \left ( \Delta a \right )^{2} + \left ( \Delta b \right )^{2}}$$
 
@@ -10,7 +10,9 @@ $$\Delta a = a_{2} - a_{1}$$
 
 $$\Delta b = b_{2} - b_{1}$$
 
-## CIE94
+---
+
+## CIE94 equation
 
 $$\LARGE \Delta E_{94} = \sqrt{\left (\frac{\Delta L}{K_{L} \times S_{L}}\right )^{2} + \left (\frac{\Delta C}{K_{C} \times S_{C}}\right )^{2} + \left (\frac{\Delta H}{K_{H} \times S_{H}}\right )^{2}}$$
 
@@ -53,7 +55,9 @@ $$S_{C} = 1 + \left (K_{1} \times C_{1}\right )$$
 
 $$S_{h} = 1 + \left (K_{2} \times C_{1}\right )$$
 
-## CIEDE2000
+---
+
+## CIEDE2000 equation
 
 $$\LARGE \Delta E_{00} = \sqrt{{\left (\frac{\Delta {L}'}{k_{L} \times S_{L}}\right )}^{2} + {\left (\frac{\Delta {C}'}{k_{C} \times S_{C}}\right )}^{2} + {\left (\frac{\Delta {H}'}{k_{H} \times S_{H}}\right )}^{2} + R_{T} \times \left (\frac{\Delta {C}'}{k_{C} \times S_{C}}\right )\left (\frac{\Delta {H}'}{k_{H} \times S_{H}}\right )}$$
 
@@ -127,7 +131,9 @@ $$S_{H} = 1 + .015 \times {\bar{C}}' \times T$$
 
 $$R_{T} = -1 \times \sin(2\Delta \theta) \times R_{C}$$
 
-## CMC l:c
+---
+
+## CMC l:c equation
 
 $$\LARGE \Delta E_{CMC} = \sqrt{ \left ( \frac{\Delta L}{l S_{L}} \right ) ^ 2 + \left ( \frac{\Delta C}{c S_{C}} \right ) ^ 2 + \left ( \frac{\Delta H}{S_{H}} \right ) ^ 2 }$$
 

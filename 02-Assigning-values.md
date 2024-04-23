@@ -3,7 +3,7 @@
 In most cases, assigning values is just based on passing array of 3 values. 
 
 ```php
-use tei187\ColorTools\Measures\Lab;
+use tei187\ColorTools\ColorModels\Lab;
 
 $lab = new Lab();
 $lab->setValues([ 63.12, -3.12, 3.31 ]);
@@ -17,7 +17,7 @@ RGB is a special case, due to differences between most typically used methods fo
 - 00 to ff hex strings.
 
 ```php
-use tei187\ColorTools\Measures\RGB;
+use tei187\ColorTools\ColorModels\RGB;
 
 $rgb = new RGB();
 

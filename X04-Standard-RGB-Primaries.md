@@ -13,7 +13,7 @@ The chromaticity coordinates of the RGB primaries depend on the specific definit
 
 ## **Standard list**
 
-Below the list of available standard RGB primaries:
+The following table contains the list of standard RGB primaries available through `\tei187\ColorTools\Dictionaries\RGBPrimaries\Standard\Primaries` namespace or loadable through appropriate dictionary.
 
 | Full name      | Illuminant | Class name    | Custom identifiers               |
 |----------------|------------|---------------|----------------------------------|
@@ -59,7 +59,7 @@ Constructor requires 4 arguments, in order:
         2.1
     );
 
-    var_dump($newPrimaries->getPrimariesName());  // string(20) "Custom Primaries Set"
-    var_dump($newPrimaries->getIlluminantName()); // string(3) "D55"
-    var_dump($newPrimaries->getGamma());          // float(2.1)
+    var_dump($newPrimaries->getPrimariesName(),  // string(20) "Custom Primaries Set"
+             $newPrimaries->getIlluminantName(), // string(3) "D55"
+             $newPrimaries->getGamma());         // float(2.1)
 ```
