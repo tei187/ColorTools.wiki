@@ -8,7 +8,8 @@ This package comes with defined standard dictionaries for:
 
 ---
 
-## CAT matrices *`tei187\ColorTools\Dictionaries\CAT\Matrices`*
+## CAT matrices 
+*`tei187\ColorTools\Dictionaries\CAT\Matrices`*
 
 ### Description
 
@@ -62,13 +63,15 @@ array(3) {
 
 ---
 
-## DeltaE dictionary *`tei187\ColorTools\Dictionaries\DeltaE\Dictionary`*
+## DeltaE dictionary 
+*`tei187\ColorTools\Dictionaries\DeltaE\Dictionary`*
 
 DeltaE dictionary is only used for methods that require deltaE calculations. It matches the passed names of the deltaE functions with their respective equations. Nothing more to see here, unless you want to check out [X06 DeltaE - used-equations](X06-Delta-E---used-equations.md) for a lot of unfathomable math equations.
 
 ---
 
-## Standard illuminants dictionary *`tei187\ColorTools\Dicitionaries\Illuminants\Standard\Dictionary`*
+## Standard illuminants dictionary 
+*`tei187\ColorTools\Dicitionaries\Illuminants\Standard\Dictionary`*
 
 ### Description
 
@@ -152,7 +155,8 @@ class WhitePoint7 {
 
 ---
 
-## RGB primaries dictionary *`tei187\ColorTools\Dictionaries\RGBPrimaries\Standard\Dictionary`*
+## RGB primaries dictionary 
+*`tei187\ColorTools\Dictionaries\RGBPrimaries\Standard\Dictionary`*
 
 ### Description
 
